@@ -1,0 +1,24 @@
+(node:9735) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+shot: docks-dusk-desktop.png
+shot: character-closeup-desktop.png
+shot: pier-lamps-desktop.png
+locator.screenshot: Timeout 28673.006999999983ms exceeded.
+Call log:
+  - taking element screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+  - attempting scroll into view action
+    - waiting for element to be stable
+
+    at shot (/home/hatch/workspace/duskfall/scripts/stills.mjs:54:36)
+    at main (/home/hatch/workspace/duskfall/scripts/stills.mjs:96:11) {
+  log: [
+    '  - taking element screenshot',
+    '  - waiting for fonts to load...',
+    '  - fonts loaded',
+    '  - attempting scroll into view action',
+    '    - waiting for element to be stable'
+  ],
+  name: 'TimeoutError'
+}

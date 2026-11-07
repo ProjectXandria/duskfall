@@ -1,0 +1,117 @@
+{
+  "at": "2026-10-20T18:41:44.997Z",
+  "results": [
+    {
+      "tier": "desktop",
+      "errors": [],
+      "checks": {
+        "spawn": true,
+        "spawnPos": [
+          0,
+          20
+        ],
+        "inputReachesGame": true,
+        "walkFrames": 40,
+        "walk": true,
+        "walkDist": 11.7,
+        "shoot": true,
+        "ammo": [
+          12,
+          11
+        ],
+        "dialogue": true,
+        "questAccepted": true,
+        "objective": "Take out the gang members at the docks.",
+        "gangCount": 5,
+        "draws": 108,
+        "tris": 88029
+      },
+      "notes": [
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/docks-dusk-desktop.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/character-closeup-desktop.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/character-vic-desktop.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/character-front-desktop.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/character-cop-desktop.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/life-fire-desktop.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/pier-lamps-desktop.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/hud-closeup-desktop.png"
+      ],
+      "finalState": {
+        "hp": 100,
+        "maxHp": 100,
+        "dead": false,
+        "wanted": 0,
+        "cash": 0,
+        "xp": 0,
+        "level": 1,
+        "activeQuest": "q1",
+        "objective": "Take out the gang members at the docks.",
+        "pos": [
+          -10,
+          42
+        ],
+        "counts": {
+          "peds": 16,
+          "gang": 0,
+          "cops": 0
+        },
+        "ammo": 11
+      }
+    },
+    {
+      "tier": "mobile",
+      "errors": [],
+      "checks": {
+        "spawn": true,
+        "spawnPos": [
+          0,
+          20
+        ],
+        "inputReachesGame": true,
+        "walkFrames": 46,
+        "walk": true,
+        "walkDist": 13.6,
+        "shoot": true,
+        "ammo": [
+          12,
+          11
+        ],
+        "dialogue": true,
+        "questAccepted": true,
+        "objective": "Take out the gang members at the docks.",
+        "gangCount": 5,
+        "draws": 60,
+        "tris": 34088
+      },
+      "notes": [
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/docks-dusk-mobile.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/character-closeup-mobile.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/character-vic-mobile.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/character-front-mobile.png",
+        "cdp-fallback used for /home/hatch/workspace/duskfall/qa/screenshots/character-cop-mobile.png",
+        "screenshot phase failed: Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'npcs')"
+      ],
+      "finalState": {
+        "hp": 100,
+        "maxHp": 100,
+        "dead": false,
+        "wanted": 0,
+        "cash": 0,
+        "xp": 0,
+        "level": 1,
+        "activeQuest": "q1",
+        "objective": "Take out the gang members at the docks.",
+        "pos": [
+          -10,
+          42
+        ],
+        "counts": {
+          "peds": 8,
+          "gang": 0,
+          "cops": 0
+        },
+        "ammo": 11
+      }
+    }
+  ]
+}
